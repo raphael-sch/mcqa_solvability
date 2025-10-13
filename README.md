@@ -3,7 +3,8 @@
 - Paper: http://arxiv.org/abs/2509.25941
 
 ## Code
-coming soon
+- Entry point: train.py 
+- Detailed instructions will follow
 
 ## Data
 - https://huggingface.co/datasets/raphaell/geoguesserMCQA
